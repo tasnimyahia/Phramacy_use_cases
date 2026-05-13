@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Table of Contents
 
 - [Overview](#overview)
@@ -487,3 +488,7 @@ git config --global alias.wip  "commit -am 'chore: wip'"
 5. Await review — at least one approval is required before merging
 
 For questions, open an issue or contact the project maintainer.
+=======
+# Phramacy_use_cases
+30 days for each use case
+>>>>>>> 62c5b99a6414ea51a6f8f90e157b855c337564d2
